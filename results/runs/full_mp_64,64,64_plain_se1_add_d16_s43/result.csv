@@ -1,0 +1,2 @@
+name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp,best_val_dice,final_val_dice,final_val_iou,params,memory_params,memory_overhead,elapsed_sec,peak_cuda_mem_gb,result_dir
+"full_mp_64,64,64_plain_se1_add_d16_s43",medpocket,plain,1,add,16,dice_bce,1.0,"64,64,64",12,43,25,1,0.001,300,4,0,1,0.4502633375521349,0.3987574403952294,0.288637747791172,794317,1648,0.002074738423072904,7909.040887117386,0.3683457374572754,"/home/tahiti/MedPocket/results/runs/full_mp_64,64,64_plain_se1_add_d16_s43"

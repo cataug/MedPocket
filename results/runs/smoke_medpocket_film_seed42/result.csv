@@ -1,0 +1,2 @@
+name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp,best_val_dice,final_val_dice,final_val_iou,params,memory_params,memory_overhead,elapsed_sec,peak_cuda_mem_gb,result_dir
+smoke_medpocket_film_seed42,medpocket,plain,0,film,32,dice_bce,1.0,"48,48,48",8,42,2,1,0.001,40,2,2,1,0.33255139736325956,0.33255139736325956,0.21944159366989055,357705,6896,0.01927845571071134,136.66368579864502,0.1703963279724121,/home/tahiti/MedPocket/results/runs/smoke_medpocket_film_seed42

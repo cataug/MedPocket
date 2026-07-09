@@ -1,0 +1,5 @@
+name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp
+smoke_unet_seed42,baseline,plain,0,none,0,dice_bce,1.0,"48,48,48",8,42,2,1,0.001,40,2,2,1
+smoke_resunet_seed42,baseline,res,0,none,0,dice_bce,1.0,"48,48,48",8,42,2,1,0.001,40,2,2,1
+smoke_medpocket_film_seed42,medpocket,plain,0,film,32,dice_bce,1.0,"48,48,48",8,42,2,1,0.001,40,2,2,1
+smoke_medpocket_filmadd_seed42,medpocket,res,1,film_add,64,dice_bce,1.0,"48,48,48",8,42,2,1,0.001,40,2,2,1

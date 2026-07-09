@@ -1,0 +1,193 @@
+label,run_name,run_dir,status,finished,has_result,has_config,has_history,has_best_model,done_time,mtime,name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp,best_val_dice,final_val_dice,final_val_iou,params,memory_params,memory_overhead,elapsed_sec,peak_cuda_mem_gb,result_dir,history_epochs,last_epoch,hist_last_train_loss,hist_best_train_loss,hist_last_train_dice,hist_best_train_dice,hist_last_val_loss,hist_best_val_loss,hist_last_val_dice,hist_best_val_dice,hist_last_val_iou,hist_best_val_iou,log_path,traceback_type,log_tail,memory_overhead_pct
+global_best_baseline,"full_base_48,48,48_res_se0_tversky_s42","/home/tahiti/MedPocket/results/runs/full_base_48,48,48_res_se0_tversky_s42",DONE,True,True,False,True,True,2026-06-16T13:19:22,2026-06-16T13:19:22,"full_base_48,48,48_res_se0_tversky_s42",baseline,res,0.0,none,0.0,tversky,1.0,"48,48,48",12.0,42.0,25.0,1.0,0.001,300.0,4.0,0.0,1.0,0.5166758824172559,0.5166758824172559,0.3885383951510432,800689.0,0.0,0.0,7387.514817714691,0.3408384323120117,"/home/tahiti/MedPocket/results/runs/full_base_48,48,48_res_se0_tversky_s42",25,25,0.5045176668961843,0.4850187520186106,0.4621251979044465,0.4797084757366705,0.4408119177818298,0.4408119177818298,0.5166758824172559,0.5166758824172559,0.3885383951510432,0.3885383951510432,"/home/tahiti/MedPocket/logs/fill__full_base_48,48,48_res_se0_tversky_s42.log",,"4it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  88%|████████▊ | 264/300 [03:28<00:20,  1.75it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  88%|████████▊ | 265/300 [03:28<00:18,  1.87it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  89%|████████▊ | 266/300 [03:29<00:19,  1.74it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  89%|████████▉ | 267/300 [03:30<00:19,  1.74it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  89%|████████▉ | 268/300 [03:31<00:27,  1.15it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  90%|████████▉ | 269/300 [03:32<00:28,  1.08it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  90%|█████████ | 270/300 [03:33<00:26,  1.12it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  90%|█████████ | 271/300 [03:33<00:21,  1.34it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  91%|█████████ | 272/300 [03:34<00:21,  1.32it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  91%|█████████ | 273/300 [03:35<00:18,  1.46it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  91%|█████████▏| 274/300 [03:35<00:15,  1.70it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  92%|█████████▏| 275/300 [03:36<00:13,  1.82it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  92%|█████████▏| 276/300 [03:36<00:13,  1.75it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  92%|█████████▏| 277/300 [03:37<00:15,  1.47it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  93%|█████████▎| 278/300 [03:38<00:14,  1.52it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  93%|█████████▎| 279/300 [03:38<00:12,  1.64it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  93%|█████████▎| 280/300 [03:39<00:12,  1.64it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  94%|█████████▎| 281/300 [03:39<00:10,  1.80it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  94%|█████████▍| 282/300 [03:40<00:09,  1.88it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  94%|█████████▍| 283/300 [03:40<00:08,  2.11it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  95%|█████████▍| 284/300 [03:41<00:07,  2.06it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  95%|█████████▌| 285/300 [03:41<00:07,  1.89it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  95%|█████████▌| 286/300 [03:42<00:07,  1.77it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  96%|█████████▌| 287/300 [03:42<00:06,  2.07it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  96%|█████████▌| 288/300 [03:42<00:05,  2.27it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  96%|█████████▋| 289/300 [03:44<00:07,  1.56it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  97%|█████████▋| 290/300 [03:44<00:05,  1.85it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  97%|█████████▋| 291/300 [03:44<00:04,  1.99it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  97%|█████████▋| 292/300 [03:45<00:03,  2.03it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  98%|█████████▊| 293/300 [03:45<00:03,  1.93it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  98%|█████████▊| 294/300 [03:47<00:04,  1.39it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  98%|█████████▊| 295/300 [03:47<00:03,  1.37it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  99%|█████████▊| 296/300 [03:48<00:02,  1.71it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  99%|█████████▉| 297/300 [03:48<00:01,  1.81it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25:  99%|█████████▉| 298/300 [03:49<00:01,  1.81it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25: 100%|█████████▉| 299/300 [03:49<00:00,  1.53it/s]
+full_base_48,48,48_res_se0_tversky_s42 25/25: 100%|██████████| 300/300 [03:50<00:00,  1.79it/s]
+                                                                                               
+{
+  ""job"": ""full_base_48,48,48_res_se0_tversky_s42"",
+  ""epoch"": 25,
+  ""train_loss"": 0.5045176668961843,
+  ""train_dice"": 0.46212519790444656,
+  ""val_loss"": 0.4408119177818298,
+  ""val_dice"": 0.5166758824172559,
+  ""val_iou"": 0.38853839515104327
+}
+[DONE] full_base_48,48,48_res_se0_tversky_s42 0.5166758824172559
+
+FINISHED 2026-06-16 13:19:29 exit=0",0.0
+best_medpocket,rescue_many_mp_res_se0_film_add_d16_tversky_s42,/home/tahiti/MedPocket/results/runs/rescue_many_mp_res_se0_film_add_d16_tversky_s42,DONE,True,True,False,True,True,2026-07-08T13:22:33,2026-07-08T13:22:33,rescue_many_mp_res_se0_film_add_d16_tversky_s42,medpocket,res,0.0,film_add,16.0,tversky,1.0,"48,48,48",12.0,42.0,25.0,1.0,0.001,300.0,4.0,0.0,1.0,0.5060163692676116,0.5060163692676116,0.3786683825694609,810145.0,9456.0,0.011671984644724,15068.57852768898,0.3573312759399414,/home/tahiti/MedPocket/results/runs/rescue_many_mp_res_se0_film_add_d16_tversky_s42,25,25,0.5102462663253149,0.4848276323080063,0.46384442162272,0.4822548821036826,0.4651063978672027,0.4651063978672027,0.5060163692676116,0.5060163692676116,0.3786683825694609,0.3786683825694609,/home/tahiti/MedPocket/logs/fill__rescue_many_mp_res_se0_film_add_d16_tversky_s42.log,,"scue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  89%|████████▉ | 267/300 [08:26<00:50,  1.52s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  89%|████████▉ | 268/300 [08:30<01:03,  2.00s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  90%|████████▉ | 269/300 [08:34<01:22,  2.68s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  90%|█████████ | 270/300 [08:36<01:15,  2.52s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  90%|█████████ | 271/300 [08:37<00:59,  2.07s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  91%|█████████ | 272/300 [08:39<00:56,  2.03s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  91%|█████████ | 273/300 [08:40<00:45,  1.70s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  91%|█████████▏| 274/300 [08:40<00:34,  1.33s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  92%|█████████▏| 275/300 [08:41<00:27,  1.08s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  92%|█████████▏| 276/300 [08:42<00:23,  1.03it/s]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  92%|█████████▏| 277/300 [08:43<00:28,  1.22s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  93%|█████████▎| 278/300 [08:45<00:26,  1.21s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  93%|█████████▎| 279/300 [08:46<00:26,  1.28s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  93%|█████████▎| 280/300 [08:48<00:33,  1.65s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  94%|█████████▎| 281/300 [08:50<00:28,  1.48s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  94%|█████████▍| 282/300 [08:51<00:24,  1.34s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  94%|█████████▍| 283/300 [08:51<00:18,  1.07s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  95%|█████████▍| 284/300 [08:52<00:17,  1.08s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  95%|█████████▌| 285/300 [08:55<00:24,  1.66s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  95%|█████████▌| 286/300 [08:56<00:22,  1.57s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  96%|█████████▌| 287/300 [08:57<00:16,  1.23s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  96%|█████████▌| 288/300 [08:57<00:12,  1.02s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  96%|█████████▋| 289/300 [08:59<00:12,  1.17s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  97%|█████████▋| 290/300 [09:00<00:10,  1.01s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  97%|█████████▋| 291/300 [09:01<00:09,  1.05s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  97%|█████████▋| 292/300 [09:01<00:07,  1.05it/s]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  98%|█████████▊| 293/300 [09:02<00:06,  1.11it/s]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  98%|█████████▊| 294/300 [09:06<00:10,  1.69s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  98%|█████████▊| 295/300 [09:07<00:08,  1.68s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  99%|█████████▊| 296/300 [09:08<00:05,  1.37s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  99%|█████████▉| 297/300 [09:10<00:04,  1.40s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25:  99%|█████████▉| 298/300 [09:11<00:02,  1.34s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25: 100%|█████████▉| 299/300 [09:14<00:01,  1.99s/it]
+rescue_many_mp_res_se0_film_add_d16_tversky_s42 25/25: 100%|██████████| 300/300 [09:15<00:00,  1.56s/it]
+                                                                                                        
+{
+  ""job"": ""rescue_many_mp_res_se0_film_add_d16_tversky_s42"",
+  ""epoch"": 25,
+  ""train_loss"": 0.5102462663253149,
+  ""train_dice"": 0.46384442162272005,
+  ""val_loss"": 0.46510639786720276,
+  ""val_dice"": 0.5060163692676116,
+  ""val_iou"": 0.37866838256946095
+}
+[DONE] rescue_many_mp_res_se0_film_add_d16_tversky_s42 0.5060163692676116",1.1671984644724094
+rescue_best_baseline,workshop_rescue_base_res_se0_tversky_s42,/home/tahiti/MedPocket/results/runs/workshop_rescue_base_res_se0_tversky_s42,DONE,True,True,False,True,True,2026-07-08T13:32:10,2026-07-08T13:32:10,workshop_rescue_base_res_se0_tversky_s42,baseline,res,0.0,none,0.0,tversky,1.0,"48,48,48",12.0,42.0,25.0,1.0,0.001,300.0,4.0,0.0,1.0,0.4873218058187424,0.482052615923028,0.3555893230905417,800689.0,0.0,0.0,15120.173791646956,0.3408384323120117,/home/tahiti/MedPocket/results/runs/workshop_rescue_base_res_se0_tversky_s42,25,25,0.5129490454991659,0.4924539053440094,0.4517333461791096,0.471799216909788,0.4629384106397629,0.4629384106397629,0.482052615923028,0.4873218058187424,0.3555893230905417,0.3681351717451847,/home/tahiti/MedPocket/logs/fill__workshop_rescue_base_res_se0_tversky_s42.log,,"[05:28<00:27,  1.30it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  88%|████████▊ | 265/300 [05:28<00:24,  1.45it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  89%|████████▊ | 266/300 [05:29<00:25,  1.35it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  89%|████████▉ | 267/300 [05:30<00:23,  1.40it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  89%|████████▉ | 268/300 [05:32<00:39,  1.23s/it]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  90%|████████▉ | 269/300 [05:33<00:38,  1.26s/it]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  90%|█████████ | 270/300 [05:34<00:35,  1.18s/it]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  90%|█████████ | 271/300 [05:35<00:29,  1.02s/it]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  91%|█████████ | 272/300 [05:36<00:29,  1.04s/it]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  91%|█████████ | 273/300 [05:37<00:25,  1.05it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  91%|█████████▏| 274/300 [05:37<00:21,  1.20it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  92%|█████████▏| 275/300 [05:38<00:19,  1.26it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  92%|█████████▏| 276/300 [05:39<00:18,  1.31it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  92%|█████████▏| 277/300 [05:40<00:19,  1.18it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  93%|█████████▎| 278/300 [05:41<00:17,  1.25it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  93%|█████████▎| 279/300 [05:41<00:15,  1.38it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  93%|█████████▎| 280/300 [05:42<00:15,  1.27it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  94%|█████████▎| 281/300 [05:43<00:13,  1.40it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  94%|█████████▍| 282/300 [05:43<00:12,  1.46it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  94%|█████████▍| 283/300 [05:44<00:10,  1.58it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  95%|█████████▍| 284/300 [05:45<00:11,  1.45it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  95%|█████████▌| 285/300 [05:46<00:12,  1.23it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  95%|█████████▌| 286/300 [05:46<00:11,  1.25it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  96%|█████████▌| 287/300 [05:47<00:08,  1.51it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  96%|█████████▌| 288/300 [05:47<00:07,  1.70it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  96%|█████████▋| 289/300 [05:48<00:07,  1.51it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  97%|█████████▋| 290/300 [05:48<00:05,  1.73it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  97%|█████████▋| 291/300 [05:49<00:05,  1.65it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  97%|█████████▋| 292/300 [05:50<00:05,  1.57it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  98%|█████████▊| 293/300 [05:51<00:05,  1.37it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  98%|█████████▊| 294/300 [05:53<00:06,  1.08s/it]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  98%|█████████▊| 295/300 [05:54<00:05,  1.01s/it]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  99%|█████████▊| 296/300 [05:54<00:03,  1.26it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  99%|█████████▉| 297/300 [05:54<00:02,  1.36it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25:  99%|█████████▉| 298/300 [05:55<00:01,  1.42it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25: 100%|█████████▉| 299/300 [05:56<00:00,  1.21it/s]
+workshop_rescue_base_res_se0_tversky_s42 25/25: 100%|██████████| 300/300 [05:57<00:00,  1.44it/s]
+                                                                                                 
+{
+  ""job"": ""workshop_rescue_base_res_se0_tversky_s42"",
+  ""epoch"": 25,
+  ""train_loss"": 0.5129490454991659,
+  ""train_dice"": 0.4517333461791096,
+  ""val_loss"": 0.4629384106397629,
+  ""val_dice"": 0.48205261592302806,
+  ""val_iou"": 0.3555893230905417
+}
+[DONE] workshop_rescue_base_res_se0_tversky_s42 0.48732180581874246
+
+FINISHED 2026-07-08 13:32:30 exit=0",0.0
+rescue_best_medpocket,workshop_rescue_mp_res_se0_film_add_d32_tversky_s42,/home/tahiti/MedPocket/results/runs/workshop_rescue_mp_res_se0_film_add_d32_tversky_s42,DONE,True,True,False,True,True,2026-07-08T13:39:30,2026-07-08T13:39:30,workshop_rescue_mp_res_se0_film_add_d32_tversky_s42,medpocket,res,0.0,film_add,32.0,tversky,1.0,"48,48,48",12.0,42.0,25.0,1.0,0.001,300.0,4.0,0.0,1.0,0.4951584856609241,0.4608285616974683,0.3374795198365393,814665.0,13976.0,0.0171555179122706,15212.535476446152,0.3573980331420898,/home/tahiti/MedPocket/results/runs/workshop_rescue_mp_res_se0_film_add_d32_tversky_s42,25,25,0.4205461629231771,0.4164245474338531,0.5463644833819284,0.56437364722542,0.5044247835874558,0.4649586141109466,0.4608285616974683,0.4951584856609241,0.3374795198365393,0.3695311686758776,/home/tahiti/MedPocket/logs/fill__workshop_rescue_mp_res_se0_film_add_d32_tversky_s42.log,,"8/300 [04:25<00:34,  1.07s/it]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  90%|████████▉ | 269/300 [04:26<00:33,  1.09s/it]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  90%|█████████ | 270/300 [04:27<00:31,  1.06s/it]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  90%|█████████ | 271/300 [04:27<00:25,  1.13it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  91%|█████████ | 272/300 [04:28<00:24,  1.12it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  91%|█████████ | 273/300 [04:29<00:21,  1.24it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  91%|█████████▏| 274/300 [04:29<00:17,  1.45it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  92%|█████████▏| 275/300 [04:30<00:17,  1.44it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  92%|█████████▏| 276/300 [04:31<00:18,  1.29it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  92%|█████████▏| 277/300 [04:33<00:22,  1.01it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  93%|█████████▎| 278/300 [04:33<00:21,  1.05it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  93%|█████████▎| 279/300 [04:34<00:18,  1.11it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  93%|█████████▎| 280/300 [04:35<00:17,  1.15it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  94%|█████████▎| 281/300 [04:36<00:14,  1.30it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  94%|█████████▍| 282/300 [04:36<00:12,  1.39it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  94%|█████████▍| 283/300 [04:37<00:10,  1.61it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  95%|█████████▍| 284/300 [04:37<00:10,  1.58it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  95%|█████████▌| 285/300 [04:38<00:10,  1.49it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  95%|█████████▌| 286/300 [04:39<00:09,  1.48it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  96%|█████████▌| 287/300 [04:39<00:07,  1.76it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  96%|█████████▌| 288/300 [04:39<00:06,  1.92it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  96%|█████████▋| 289/300 [04:40<00:06,  1.70it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  97%|█████████▋| 290/300 [04:40<00:05,  1.88it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  97%|█████████▋| 291/300 [04:41<00:04,  1.86it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  97%|█████████▋| 292/300 [04:42<00:04,  1.82it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  98%|█████████▊| 293/300 [04:42<00:04,  1.62it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  98%|█████████▊| 294/300 [04:44<00:05,  1.15it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  98%|█████████▊| 295/300 [04:45<00:04,  1.17it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  99%|█████████▊| 296/300 [04:45<00:02,  1.43it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  99%|█████████▉| 297/300 [04:46<00:02,  1.49it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25:  99%|█████████▉| 298/300 [04:46<00:01,  1.51it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25: 100%|█████████▉| 299/300 [04:47<00:00,  1.31it/s]
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 25/25: 100%|██████████| 300/300 [04:48<00:00,  1.55it/s]
+                                                                                                            
+{
+  ""job"": ""workshop_rescue_mp_res_se0_film_add_d32_tversky_s42"",
+  ""epoch"": 25,
+  ""train_loss"": 0.4205461629231771,
+  ""train_dice"": 0.5463644833819284,
+  ""val_loss"": 0.5044247835874558,
+  ""val_dice"": 0.46082856169746833,
+  ""val_iou"": 0.33747951983653934
+}
+[DONE] workshop_rescue_mp_res_se0_film_add_d32_tversky_s42 0.49515848566092413
+
+FINISHED 2026-07-08 13:39:49 exit=0",1.7155517912270688

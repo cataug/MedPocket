@@ -1,0 +1,2 @@
+name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp,best_val_dice,final_val_dice,final_val_iou,params,memory_params,memory_overhead,elapsed_sec,peak_cuda_mem_gb,result_dir
+smoke_unet_seed42,baseline,plain,0,none,0,dice_bce,1.0,"48,48,48",8,42,2,1,0.001,40,2,2,1,0.3287746195633165,0.3287746195633165,0.21433456489334027,350809,0,0.0,117.09012031555176,0.15441465377807617,/home/tahiti/MedPocket/results/runs/smoke_unet_seed42

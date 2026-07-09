@@ -1,0 +1,2 @@
+task_folder,task_name,imagesTr,labelsTr,imagesTs,has_dataset_json,modality,labels,path,real_path
+Task10_Colon,Colon,252,252,128,True,{'0': 'CT'},"{'0': 'background', '1': 'colon cancer primaries'}",/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon,/home/tahiti/ECCV_DATASETS/18_MedicalSegmentationDecathlon/extracted/Task10_Colon

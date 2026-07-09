@@ -1,0 +1,16 @@
+run_name,conditioning,memory_dim,loss,seed,best_val_dice,final_val_iou,params,memory_params,memory_overhead_pct,elapsed_sec
+rescue_many_mp_res_se0_film_add_d16_tversky_s42,film_add,16.0,tversky,42.0,0.5060,0.3787,810145.0,9456.0,1.1672,15068.5785
+rescue_many_mp_res_se0_film_d8_tversky_s42,film,8.0,tversky,42.0,0.5031,0.3813,807669.0,6980.0,0.8642,15074.6284
+rescue_many_mp_res_se0_film_d16_tversky_s42,film,16.0,tversky,42.0,0.5001,0.3787,808513.0,7824.0,0.9677,15280.3208
+rescue_many_mp_res_se0_film_add_d8_tversky_s42,film_add,8.0,tversky,42.0,0.4982,0.3708,808533.0,7844.0,0.9702,15422.2105
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s42,film_add,32.0,tversky,42.0,0.4952,0.3375,814665.0,13976.0,1.7156,15212.5355
+workshop_rescue_mp_res_se0_add_d128_tversky_s43,add,128.0,tversky,43.0,0.4949,0.3620,813201.0,12512.0,1.5386,14746.3523
+"full_mp_48,48,48_res_se0_film_d16_s43",film,16.0,dice_bce,43.0,0.4941,0.3643,808513.0,7824.0,0.9677,7760.1843
+"full_mp_48,48,48_res_se0_film_add_d32_s42",film_add,32.0,dice_bce,42.0,0.4941,0.3692,814665.0,13976.0,1.7156,7303.2579
+workshop_rescue_mp_res_se0_add_d32_tversky_s42,add,32.0,tversky,42.0,0.4937,0.3753,803889.0,3200.0,0.3981,15272.5181
+rescue_many_mp_res_se1_film_d16_tversky_s42,film,16.0,tversky,42.0,0.4926,0.3726,812601.0,7824.0,0.9628,15558.5691
+rescue_many_mp_res_se0_add_d8_tversky_s42,add,8.0,tversky,42.0,0.4925,0.3755,801561.0,872.0,0.1088,15074.5298
+workshop_rescue_mp_res_se0_film_add_d32_tversky_s43,film_add,32.0,tversky,43.0,0.4925,0.3484,814665.0,13976.0,1.7156,9269.2365
+rescue_many_mp_res_se0_add_d32_tversky_s42,add,32.0,tversky,42.0,0.4924,0.3651,803889.0,3200.0,0.3981,15081.6070
+rescue_many_mp_res_se0_film_d32_tversky_s42,film,32.0,tversky,42.0,0.4920,0.3664,811497.0,10808.0,1.3319,15289.0643
+workshop_rescue_mp_res_se0_film_d32_tversky_s43,film,32.0,tversky,43.0,0.4918,0.3707,811497.0,10808.0,1.3319,9265.3765

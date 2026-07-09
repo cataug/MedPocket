@@ -1,0 +1,9 @@
+================================================================================
+Task10_Colon
+name: Colon
+description: Colon Cancer segmentation
+tensorImageSize: 3D
+modality: {'0': 'CT'}
+labels: {'0': 'background', '1': 'colon cancer primaries'}
+numTraining: 126
+numTest: 64

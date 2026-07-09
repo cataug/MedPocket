@@ -1,0 +1,4 @@
+conditioning,n,mean_dice,std_dice,max_dice,mean_overhead
+add,198,0.4394,0.0295,0.4949,0.6248
+film_add,195,0.4384,0.0318,0.5060,3.4801
+film,214,0.4350,0.0406,0.5031,2.8739

@@ -1,0 +1,6 @@
+Case,run_name,method,block,se,conditioning,memory_dim,loss,patch,seed,best_val_dice,final_val_iou,params,memory_params,memory_overhead_pct,elapsed_sec
+global_best,"full_base_48,48,48_res_se0_tversky_s42",baseline,res,0.0,none,0.0,tversky,"48,48,48",42.0,0.5167,0.3885,800689.0,0.0,0.0000,7387.51
+baseline_best,"full_base_48,48,48_res_se0_tversky_s42",baseline,res,0.0,none,0.0,tversky,"48,48,48",42.0,0.5167,0.3885,800689.0,0.0,0.0000,7387.51
+medpocket_best,rescue_many_mp_res_se0_film_add_d16_tversky_s42,medpocket,res,0.0,film_add,16.0,tversky,"48,48,48",42.0,0.5060,0.3787,810145.0,9456.0,1.1672,15068.58
+workshop_rescue_baseline_best,workshop_rescue_base_res_se0_tversky_s42,baseline,res,0.0,none,0.0,tversky,"48,48,48",42.0,0.4873,0.3556,800689.0,0.0,0.0000,15120.17
+workshop_rescue_medpocket_best,workshop_rescue_mp_res_se0_film_add_d32_tversky_s42,medpocket,res,0.0,film_add,32.0,tversky,"48,48,48",42.0,0.4952,0.3375,814665.0,13976.0,1.7156,15212.54

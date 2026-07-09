@@ -1,0 +1,2 @@
+name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp,best_val_dice,final_val_dice,final_val_iou,params,memory_params,memory_overhead,elapsed_sec,peak_cuda_mem_gb,result_dir
+smoke_resunet_seed42,baseline,res,0,none,0,dice_bce,1.0,"48,48,48",8,42,2,1,0.001,40,2,2,1,0.30352636295136404,0.30352636295136404,0.19787401280131534,356193,0,0.0,120.66170358657837,0.1544966697692871,/home/tahiti/MedPocket/results/runs/smoke_resunet_seed42

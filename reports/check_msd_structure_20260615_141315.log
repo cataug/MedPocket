@@ -1,0 +1,88 @@
+============================================================
+MedPocket MSD structure check
+TIME : Mon Jun 15 02:13:15 PM MSK 2026
+ROOT : /home/tahiti/MedPocket
+TASKS: /home/tahiti/MedPocket/data/msd/tasks
+LOG  : /home/tahiti/MedPocket/reports/check_msd_structure_20260615_141315.log
+============================================================
+
+[1] Basic folders:
+OK   /home/tahiti/MedPocket
+OK   /home/tahiti/MedPocket/data
+OK   /home/tahiti/MedPocket/data/msd
+OK   /home/tahiti/MedPocket/data/msd/tasks
+OK   /home/tahiti/MedPocket/data/msd/splits
+OK   /home/tahiti/MedPocket/reports
+OK   /home/tahiti/MedPocket/scripts
+
+[2] Disk usage:
+4.0K	/home/tahiti/MedPocket/logs
+4.0K	/home/tahiti/MedPocket/results
+8.0K	/home/tahiti/MedPocket/data/msd/raw
+8.0K	/home/tahiti/MedPocket/data/msd/tasks
+8.0K	/home/tahiti/MedPocket/scripts
+20K	/home/tahiti/MedPocket/reports
+68K	/home/tahiti/MedPocket/data/msd/splits
+88K	/home/tahiti/MedPocket/data/msd
+92K	/home/tahiti/MedPocket/data
+156K	/home/tahiti/MedPocket
+
+[3] Task folders:
+/home/tahiti/MedPocket/data/msd/tasks
+/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon
+
+[4] Per-task structure:
+TASK                            imgTr    labTr    imgTs     json      bad
+Task10_Colon                      252      252      128        1        0
+
+[5] Missing expected subfolders:
+
+[6] Checking image-label filename pairs:
+Task10_Colon: OK pairs
+
+[7] Dataset.json preview:
+================================================================================
+Task10_Colon
+name: Colon
+description: Colon Cancer segmentation
+tensorImageSize: 3D
+modality: {'0': 'CT'}
+labels: {'0': 'background', '1': 'colon cancer primaries'}
+numTraining: 126
+numTest: 64
+
+[8] Manifest existence:
+OK manifest: /home/tahiti/MedPocket/data/msd/splits/msd_manifest.csv
+Rows:
+381 /home/tahiti/MedPocket/data/msd/splits/msd_manifest.csv
+Head:
+task_folder,task_name,split,case_id,image_path,label_path,has_label
+Task10_Colon,Colon,train,._colon_001,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_001.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_001.nii.gz,True
+Task10_Colon,Colon,train,._colon_005,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_005.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_005.nii.gz,True
+Task10_Colon,Colon,train,._colon_006,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_006.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_006.nii.gz,True
+Task10_Colon,Colon,train,._colon_007,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_007.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_007.nii.gz,True
+Task10_Colon,Colon,train,._colon_008,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_008.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_008.nii.gz,True
+Task10_Colon,Colon,train,._colon_009,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_009.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_009.nii.gz,True
+Task10_Colon,Colon,train,._colon_011,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_011.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_011.nii.gz,True
+Task10_Colon,Colon,train,._colon_012,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_012.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_012.nii.gz,True
+Task10_Colon,Colon,train,._colon_015,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_015.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_015.nii.gz,True
+Task10_Colon,Colon,train,._colon_022,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_022.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_022.nii.gz,True
+Task10_Colon,Colon,train,._colon_024,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_024.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_024.nii.gz,True
+Task10_Colon,Colon,train,._colon_025,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_025.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_025.nii.gz,True
+Task10_Colon,Colon,train,._colon_026,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_026.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_026.nii.gz,True
+Task10_Colon,Colon,train,._colon_027,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_027.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_027.nii.gz,True
+Task10_Colon,Colon,train,._colon_028,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_028.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_028.nii.gz,True
+Task10_Colon,Colon,train,._colon_029,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_029.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_029.nii.gz,True
+Task10_Colon,Colon,train,._colon_030,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_030.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_030.nii.gz,True
+Task10_Colon,Colon,train,._colon_031,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_031.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_031.nii.gz,True
+Task10_Colon,Colon,train,._colon_032,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/._colon_032.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/._colon_032.nii.gz,True
+
+============================================================
+RESULT: OK, structure looks sane.
+Reports:
+  /home/tahiti/MedPocket/reports/check_msd_structure_20260615_141315.log
+  /home/tahiti/MedPocket/reports/msd_task_counts_table.txt
+  /home/tahiti/MedPocket/reports/msd_missing_structure.txt
+  /home/tahiti/MedPocket/reports/msd_pair_check.txt
+  /home/tahiti/MedPocket/reports/msd_dataset_json_preview.txt
+============================================================

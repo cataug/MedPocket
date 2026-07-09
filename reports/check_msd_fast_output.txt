@@ -1,0 +1,11 @@
+================================================================================
+MedPocket MSD check
+TASKS_ROOT: /home/tahiti/MedPocket/data/msd/tasks
+Tasks: 1
+================================================================================
+Task10_Colon              train_img= 252 train_lab= 252 test_img= 128 json=True
+================================================================================
+Saved summary : /home/tahiti/MedPocket/reports/msd_summary.csv
+Saved manifest: /home/tahiti/MedPocket/data/msd/splits/msd_manifest.csv
+Manifest rows : 380
+================================================================================

@@ -1,0 +1,6 @@
+case_id,path,split,fg_voxels,max_slice_area,shape
+colon_129,/home/tahiti/MedPocket/data/msd/cache_npz/colon_129.npz,,148106,1847,"(512, 512, 99)"
+colon_066,/home/tahiti/MedPocket/data/msd/cache_npz/colon_066.npz,,15824,435,"(512, 512, 92)"
+colon_008,/home/tahiti/MedPocket/data/msd/cache_npz/colon_008.npz,,8744,259,"(512, 512, 149)"
+colon_193,/home/tahiti/MedPocket/data/msd/cache_npz/colon_193.npz,,9079,146,"(512, 512, 124)"
+colon_176,/home/tahiti/MedPocket/data/msd/cache_npz/colon_176.npz,,359,28,"(512, 512, 113)"

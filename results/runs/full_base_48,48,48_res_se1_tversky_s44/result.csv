@@ -1,0 +1,2 @@
+name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp,best_val_dice,final_val_dice,final_val_iou,params,memory_params,memory_overhead,elapsed_sec,peak_cuda_mem_gb,result_dir
+"full_base_48,48,48_res_se1_tversky_s44",baseline,res,1,none,0,tversky,1.0,"48,48,48",12,44,25,1,0.001,300,4,0,1,0.4737417683024138,0.4450268327168503,0.32783625602898764,804777,0,0.0,8217.712447404861,0.34093761444091797,"/home/tahiti/MedPocket/results/runs/full_base_48,48,48_res_se1_tversky_s44"

@@ -1,0 +1,2 @@
+name,method,block,se,conditioning,memory_dim,loss,low_data,patch,base,seed,epochs,batch,lr,samples_per_epoch,val_crops_per_case,workers,amp,best_val_dice,final_val_dice,final_val_iou,params,memory_params,memory_overhead,elapsed_sec,peak_cuda_mem_gb,result_dir
+workshop_rescue_base_res_se0_tversky_s42,baseline,res,0,none,0,tversky,1.0,"48,48,48",12,42,25,1,0.001,300,4,0,1,0.48732180581874246,0.48205261592302806,0.3555893230905417,800689,0,0.0,15120.173791646957,0.3408384323120117,/home/tahiti/MedPocket/results/runs/workshop_rescue_base_res_se0_tversky_s42

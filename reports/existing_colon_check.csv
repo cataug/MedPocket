@@ -1,0 +1,6 @@
+case_id,image,label,image_exists,label_exists,image_shape,label_shape
+colon_144,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/colon_144.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/colon_144.nii.gz,True,True,"(512, 512, 79)","(512, 512, 79)"
+colon_012,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/colon_012.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/colon_012.nii.gz,True,True,"(512, 512, 88)","(512, 512, 88)"
+colon_005,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/colon_005.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/colon_005.nii.gz,True,True,"(512, 512, 98)","(512, 512, 98)"
+colon_206,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/colon_206.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/colon_206.nii.gz,True,True,"(512, 512, 102)","(512, 512, 102)"
+colon_138,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/imagesTr/colon_138.nii.gz,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon/labelsTr/colon_138.nii.gz,True,True,"(512, 512, 81)","(512, 512, 81)"

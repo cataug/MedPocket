@@ -1,0 +1,2 @@
+task_id,task_folder,task_name,modality,labels,imagesTr,labelsTr,paired,train_split,val_split,imagesTs,missing_labels,path
+0,Task10_Colon,Colon,"{""0"": ""CT""}","{""0"": ""background"", ""1"": ""colon cancer primaries""}",126,126,126,101,25,64,0,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon

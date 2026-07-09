@@ -1,0 +1,1 @@
+/home/tahiti/ECCV_DATASETS/18_MedicalSegmentationDecathlon/extracted/Task10_Colon

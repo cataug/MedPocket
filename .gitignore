@@ -1,0 +1,42 @@
+# raw data / medical volumes
+data/
+datasets/
+cache/
+cache_npz/
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.dcm
+
+# model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+models/
+weights/
+
+# heavy archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# python/system
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# experiment junk
+wandb/
+mlruns/
+events.out.tfevents*
+tmp/
+temp/

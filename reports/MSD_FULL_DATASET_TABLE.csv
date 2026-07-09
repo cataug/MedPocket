@@ -1,0 +1,2 @@
+task_folder,task_name,description,modality,labels,tensorImageSize,numTraining_json,numTest_json,train_images_found,train_labels_found,test_images_found,pair_status,missing_labels_count,dataset_json_exists,reference,licence,release,task_path,real_task_path
+Task10_Colon,Colon,Colon Cancer segmentation,0: CT,0: background; 1: colon cancer primaries,3D,126,64,252,252,128,OK,0,True, Memorial Sloan Kettering Cancer Center,CC-BY-SA 4.0,1.0 06/08/2018,/home/tahiti/MedPocket/data/msd/tasks/Task10_Colon,/home/tahiti/ECCV_DATASETS/18_MedicalSegmentationDecathlon/extracted/Task10_Colon
